@@ -1,8 +1,11 @@
-# OpenAPS project
+# OpenAPS LP implementation
 June 14, 2016 - Implement a closed loop artificial pancreas system for evaluation by a family member.
 
 Review the [project log](https://github.com/bfaloona/openaps-lp/wiki/Project-Log) for the latest
 ## Overview
+* [Nightscout](https://nightscout-lp.herokuapp.com)
+* [OpenAPS LP github repository](https://github.com/bfaloona/openaps-lp/)
+* [OpenAPS LP github wiki](https://github.com/bfaloona/openaps-lp/wiki/) (this page)
 
 ### CGM Hardware
 * Dexcom 5
