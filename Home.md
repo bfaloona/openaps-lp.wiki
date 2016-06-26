@@ -7,7 +7,7 @@ Review the [project log](https://github.com/bfaloona/openaps-lp/wiki/Project-Log
 * [OpenAPS LP github repository](https://github.com/bfaloona/openaps-lp/)
 * [OpenAPS LP github wiki](https://github.com/bfaloona/openaps-lp/wiki/) (this page)
 
-![Prototype 2](https://goo.gl/photos/fUqNA6Ntn6FJ4Hbi6)
+![Prototype 2](https://lh3.googleusercontent.com/xlJkYox9oYU3cRV84GYFlKzLtKJJ1Uq00X2sw-0G973xpqSHGZ6YJE_ERYckvhIQEPOA38_1482iIw=w2086-h1564-no)
 
 ### CGM Hardware
 * Dexcom 5
