@@ -7,13 +7,11 @@ Review the [project log](https://github.com/bfaloona/openaps-lp/wiki/Project-Log
 * [OpenAPS LP github repository](https://github.com/bfaloona/openaps-lp/)
 * [OpenAPS LP github wiki](https://github.com/bfaloona/openaps-lp/wiki/) (this page)
 
+![Prototype 2](https://goo.gl/photos/fUqNA6Ntn6FJ4Hbi6)
+
 ### CGM Hardware
 * Dexcom 5
 * iPHone
-
-### Nightscout
-* Heroku Hobby account (https://nightscout-lp.herokuapp.com)
-* free mLab mongodb deployment (https://mlab.com/databases/nightscout-lp)
 
 ### APS Hardware
 * Medtronic Paradigm Insulin Pump (523)
@@ -21,3 +19,8 @@ Review the [project log](https://github.com/bfaloona/openaps-lp/wiki/Project-Log
 * Raspberry Pi Zero
 * 4000mAh 2.1A Power bank
 * Mobile Internet (iPhone)
+
+### Services, etc
+* Heroku Hobby account (https://nightscout-lp.herokuapp.com)
+* free mLab mongodb deployment (https://mlab.com/databases/nightscout-lp)
+* IFTTT account
