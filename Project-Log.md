@@ -1,5 +1,11 @@
 ## OpenAPS Project Log
 
+### July 5
+* Openaps is not enacting suggestions.
+
+### June 30
+* Need to add this to loop: if corrupt/stuck, clone new from github and reboot. `git clone --depth 1000 <remote-url>`
+
 ### June 24
 * Cleaned repo and made public
 
