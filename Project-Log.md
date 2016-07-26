@@ -1,5 +1,7 @@
 ## OpenAPS Project Log
 
+### July 25
+Running closed loop!
 ### July 5
 * Openaps is not enacting suggestions.
 
