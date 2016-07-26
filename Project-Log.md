@@ -1,7 +1,10 @@
 ## OpenAPS Project Log
 
 ### July 25
-Running closed loop!
+* Running closed loop!
+* determine basal seems to use old data, and then enact that after a delay!
+
+
 ### July 5
 * Openaps is not enacting suggestions.
 
