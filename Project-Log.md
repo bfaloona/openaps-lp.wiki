@@ -3,9 +3,10 @@
 ### July 27
 * Creating backup SD Cards
   * https://wiki.archlinux.org/index.php/full_system_backup_with_rsync
-  * http://raspberrypi.stackexchange.com/questions/13611/using-rsync-to-backup-pi
+  * http://raspberrypi.stackexchange.com/questions/5427/can-a-raspberry-pi-be-used-to-create-a-backup-of-itself/28087#28087
+  * Full rsync backup to local sdcard 15:48 to ...
 * Second overnight loop
-  * git corruption (~2am) preventing looping
+  * git corruption (~2am) prevented looping
 
 ### July 26
 * report errors can cause stale data to be used in temp basal changes
