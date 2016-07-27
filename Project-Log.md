@@ -1,5 +1,11 @@
 ## OpenAPS Project Log
 
+### July 27
+* Creating backup SD Cards
+  * https://wiki.archlinux.org/index.php/full_system_backup_with_rsync
+* Second overnight loop
+  * git corruption (~2am) preventing looping
+
 ### July 26
 * report errors can cause stale data to be used in temp basal changes
   * 15+ min enact delay
