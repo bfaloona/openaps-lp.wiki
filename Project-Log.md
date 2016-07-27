@@ -1,9 +1,17 @@
 ## OpenAPS Project Log
 
+### July 26
+* report errors can cause stale data to be used in temp basal changes
+** 15+ min enact delay
+* First overnight loop
+** Basically in range first half
+** Slow to recover in afternoon
+** Several anomalous glucose reading periods. ??
+** IOB displayed in nightscout was very wrong several times
+** Increased max daily basal rate to 1.1, yielding max basal of 3.2 for openaps 
+
 ### July 25
 * Running closed loop!
-* determine basal seems to use old data, and then enact that after a delay!
-
 
 ### July 5
 * Openaps is not enacting suggestions.
