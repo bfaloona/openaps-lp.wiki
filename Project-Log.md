@@ -3,6 +3,7 @@
 ### July 27
 * Creating backup SD Cards
   * https://wiki.archlinux.org/index.php/full_system_backup_with_rsync
+  * http://raspberrypi.stackexchange.com/questions/13611/using-rsync-to-backup-pi
 * Second overnight loop
   * git corruption (~2am) preventing looping
 
