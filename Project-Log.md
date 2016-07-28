@@ -1,10 +1,14 @@
 ## OpenAPS Project Log
 
+### July 28
+  * Configure dynamic dns for remote control
+
 ### July 27
 * Creating backup SD Cards
   * https://wiki.archlinux.org/index.php/full_system_backup_with_rsync
   * http://raspberrypi.stackexchange.com/questions/5427/can-a-raspberry-pi-be-used-to-create-a-backup-of-itself/28087#28087
-  * Full rsync backup to local sdcard 15:48 to ...
+  * Full rsync backup to local sdcard
+    * rsync succeeds, but sdcard copy Won't boot. running `fsck` did not help.
 * Second overnight loop
   * git corruption (~2am) prevented looping
 
@@ -16,7 +20,11 @@
   * Slow to recover in afternoon
   * Several anomalous glucose reading periods. ??
   * IOB displayed in nightscout was very wrong several times
-  * Increased max daily basal rate to 1.1, yielding max basal of 3.2 for openaps 
+  * Increase max basal rate from 2.8 to 3.2U
+    * Want to enable more aggressive intervention
+    * Low Target moved from 120 to 130. High target remains at 130.
+    * Increased max daily basal rate to 1.1
+      * Added 1/2 hour 2 1.1U and 1/2 hour @ 0.02U basal rates
 
 ### July 25
 * Running closed loop!
