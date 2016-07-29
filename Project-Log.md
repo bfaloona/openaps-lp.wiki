@@ -1,7 +1,11 @@
 ## OpenAPS Project Log
 
 ### July 28
-  * Configure dynamic dns for remote control
+  * Configure remote control
+  * Alarms
+    * Dexcom Receiver
+      * Low: 55
+    * Dexcom Share
 
 ### July 27
 * Creating backup SD Cards
