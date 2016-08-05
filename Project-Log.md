@@ -1,5 +1,17 @@
 ## OpenAPS Project Log
 
+### August 5
+  * kernel panic!
+```
+pi@openaps-lp:~ $ 
+Message from syslogd@openaps-lp at Aug  5 01:15:58 ...
+ kernel:[51370.010482] Internal error: Oops - BUG: 0 [#1] SMP ARM
+
+Message from syslogd@openaps-lp at Aug  5 01:15:58 ...
+ kernel:[51370.192636] Process swapper/0 (pid: 0, stack limit = 0x80804210)
+packet_write_wait: Connection to 2606:6000:6902:fff0:3284:dbe5:2aaf:d839: Broken pipe
+```
+
 ### July 28
   * Configure remote control
   * Alarms
