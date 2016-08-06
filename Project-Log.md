@@ -1,8 +1,8 @@
 ## OpenAPS Project Log
 
 ### August 5
-  * Installing dataplicity to enable ssh access from anywhere
-    * curl -s https://www.dataplicity.com/phpqr1gu.sh | sudo sh
+  * Installing weaved to enable ssh access from anywhere
+    * https://github.com/weaved/installer/tree/master/Raspbian%20deb/1.3-07
   * Improved loop significantly
   * Still need to pipe STDERR to logger
   * Validated rig running on iPhone6 personal hotspot
