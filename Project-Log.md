@@ -1,7 +1,13 @@
 ## OpenAPS Project Log
 
 ### August 5
-  * kernel panic!
+  * Installing dataplicity to enable ssh access from anywhere
+    * curl -s https://www.dataplicity.com/phpqr1gu.sh | sudo sh
+  * Improved loop significantly
+  * Still need to pipe STDERR to logger
+  * Validated rig running on iPhone6 personal hotspot
+  * implemented scripts/git-reclone.sh
+  * kernel panic overnight
 ```
 pi@openaps-lp:~ $ 
 Message from syslogd@openaps-lp at Aug  5 01:15:58 ...
