@@ -11,9 +11,20 @@ git clone https://github.com/oskarpearson/mmeowlink.git mmeowlink-source
 cd mmeowlink-source
 git checkout master
 sudo pip install -e .
+
 cd ~/openaps-lp2
 openaps vendor add --path . mmeowlink.vendors.mmeowlink
 openaps device remove pump
+
+openaps device add pump mmeowlink subg_rfspy /dev/ttyACM0 <serial_number>
+
+lsusb
+    Bus 001 Device 004: ID 1d50:8001 OpenMoko, Inc.
+sudo touch /etc/udev/rules.d/90-mmeowlink.rules
+sudo nano /etc/udev/rules.d/90-mmeowlink.rules
+
+openaps use pump mmtune
+    openaps-use pump: error: argument USAGE: invalid choice: 'mmtune'
 
 ```
   * 
