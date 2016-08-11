@@ -1,5 +1,10 @@
 ## OpenAPS Project Log
 
+### August 11
+  * Flash TI Stick
+    * [TI Dongle hex file](https://github.com/ps2/subg_rfspy/releases/download/v0.8-1-g792242b-1-g88b4376/usb_ep0_TI_DONGLE_US_STDLOC.hex)
+    * [TI CC Debugger User Guide](http://www.ti.com/lit/ug/swru069g/swru069g.pdf)
+
 ### August 10
   * Next Prototype!
     * Raspberry Pi Zero
