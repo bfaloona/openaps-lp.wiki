@@ -3,7 +3,20 @@
 ### August 11
   * Flash TI Stick
     * [TI Dongle hex file](https://github.com/ps2/subg_rfspy/releases/download/v0.8-1-g792242b-1-g88b4376/usb_ep0_TI_DONGLE_US_STDLOC.hex)
-    * [TI CC Debugger User Guide](http://www.ti.com/lit/ug/swru069g/swru069g.pdf)
+    * [TI CC Debugger User Guide](http://www.ti.com/lit/ug/swru197h/swru197h.pdf)
+    * TI Flash Programmer [Download (windows)](http://www.ti.com/tool/flash-programmer) and [User Guide](http://www.ti.com/lit/ug/swru069g/swru069g.pdf)
+  * Install mmeowlink - 
+```
+git clone https://github.com/oskarpearson/mmeowlink.git mmeowlink-source
+cd mmeowlink-source
+git checkout master
+sudo pip install -e .
+cd ~/openaps-lp2
+openaps vendor add --path . mmeowlink.vendors.mmeowlink
+openaps device remove pump
+
+```
+  * 
 
 ### August 10
   * Next Prototype!
