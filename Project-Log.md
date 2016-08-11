@@ -1,5 +1,17 @@
 ## OpenAPS Project Log
 
+### August 10
+  * Next Prototype!
+    * Raspberry Pi Zero
+    * TI Stick
+    * BLE Dongle
+    * Zero LiPo
+    * OLED 128x64 screen for status messages
+    * Button to trigger status message scrolling, and system shutdown
+
+### August 9 
+  * iPhone 6 WiFi Personal hotspot not working
+
 ### August 5
   * Installing weaved to enable ssh access from anywhere
     * https://github.com/weaved/installer/tree/master/Raspbian%20deb/1.3-07
