@@ -1,9 +1,16 @@
 # OpenAPS Operational Notes
 
-If you build a DIY OpenAPS implementation, you might find these operational notes useful for day to day operation and troubleshooting.
+If you build a DIY OpenAPS implementation, you might find these notes useful for day to day operation and troubleshooting.
 
-# Modify this document to provide details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and anyone helping operate the OpenAPS implementation.
+**You must copy and modify this document** to reflect the details of your OpenAPS implementation (both hardware and software). 
+
+Treat this document as a guide that helps you provide details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and anyone helping operate the OpenAPS implementation.
+
 ## Overview
+T1D Contact info:
+T1D Emergency contact info:
+T1D Medical contact info:
+OpenAPS technical contact info:
 
 ## Links
 * [My Nightscout site]()
