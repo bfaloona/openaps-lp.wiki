@@ -1,5 +1,13 @@
 ## OpenAPS Project Log
 
+### August 21
+* Configure Papertrail by adding this to /etc/rsyslog.conf
+```
+*.*     @logs4.papertrailapp.com:39632
+```
+* restart rsyslog service with: `sudo service rsyslog restart`
+* POW! Logs are online at: https://papertrailapp.com/systems/openaps-lp/events
+
 ### August 11
   * Flash TI Stick
     * [TI Dongle hex file](https://github.com/ps2/subg_rfspy/releases/download/v0.8-1-g792242b-1-g88b4376/usb_ep0_TI_DONGLE_US_STDLOC.hex)
