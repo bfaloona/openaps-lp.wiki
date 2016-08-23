@@ -1,7 +1,25 @@
 ## OpenAPS Project Log
 
 ### August 23
+* Testing [loop setup script](https://github.com/scottleibrand/openaps-sh/blob/json-import/setup.sh)
 * Nightscout site returning 500 errors for UI requests. The entries API returns stale data.
+  * `heroku logs` revealed [these logs](https://gist.github.com/bfaloona/05c887159357aac56f07900e03587fb6)
+```
+2016-08-23T20:05:20.996864+00:00 app[web.1]: RUNNING 0 failures 0
+2016-08-23T20:05:21.229571+00:00 app[web.1]: 	 sgvs:457, treatments:17, profiles:1, devicestatus:11, tempbasalTreatments:6
+2016-08-23T20:05:21.243220+00:00 app[web.1]: TypeError: Cannot read property 'time' of null
+2016-08-23T20:05:20.997080+00:00 app[web.1]: First run, fetching 3
+2016-08-23T20:05:21.243227+00:00 app[web.1]:     at fromDeviceStatus (/app/lib/plugins/iob.js:82:17)
+...
+2016-08-23T20:05:21.243228+00:00 app[web.1]:     at Function.map (/app/node_modules/lodash/lodash.js:8851:14)
+2016-08-23T20:05:21.229568+00:00 app[web.1]: Load Complete:
+2016-08-23T20:05:21.243229+00:00 app[web.1]:     at thru (/app/node_modules/lodash/lodash.js:8089:14)
+2016-08-23T20:05:21.243231+00:00 app[web.1]:     at baseWrapperValue (/app/node_modules/lodash/lodash.js:3898:14)
+...
+2016-08-23T20:05:21.255732+00:00 app[web.1]: error: Forever detected script exited with code: 8
+2016-08-23T20:05:21.258175+00:00 app[web.1]: error: Script restart attempt #546
+...
+```
 
 ### August 22
 * LP started 5 day course of steroids
