@@ -1,5 +1,12 @@
 ## OpenAPS Project Log
 
+### August 23
+* Nightscout site returning 500 errors for UI requests. The entries API returns stale data.
+
+### August 22
+* LP started 5 day course of steroids
+* Simplified logging restored STDERR to syslog
+
 ### August 21
 * Configure Papertrail by adding this to /etc/rsyslog.conf
 ```
