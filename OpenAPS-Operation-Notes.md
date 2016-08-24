@@ -12,9 +12,18 @@ Treat this document as a guide that helps you provide details for each of the to
     T1D Medical contact info:
     OpenAPS technical contact info:
 
-## Links
+## Monitoring
 * [My Nightscout site]()
-* [My OpenAPS implementation repository]()
+
+## Tools
+version|name of component|command to re-install
+0.2.0|oref0 stable|sudo npm install -g oref0
+-|oref0 development|sudo npm install -g git://github.com/openaps/oref0.git#dev
+
+## Network Access
+
+## Remote Login
+* [Dynamic network solution]() (Weaved, etc)
 * [OpenAPS Docs]()
 * [OpenAPS Community Discussion]()
 
