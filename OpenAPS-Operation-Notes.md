@@ -7,22 +7,17 @@ If you build a DIY OpenAPS implementation, you might find these notes useful for
 Treat this document as a guide that helps you provide details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and those operating the OpenAPS implementation.
 
 ## Overview
-<table>
-<tr>
-  <td><strong>Contact</strong></td>
-  <td><strong>Monitoring</strong></td>
-</tr>
-<tr>
-  <td>
-    T1D Contact info:
-    T1D Emergency contact info:
-    T1D Medical contact info:
-    OpenAPS technical contact info:
-  </td>
-  <td> [My Nightscout site]()
-  </td>
-</tr>
-</table>
+
+| Role | Name | Phone |
+| :---         |     :---:      |          :--- |
+| T1D   |      |    |
+| Primary Support     |        |      |
+| Emergency Contact     |        |      |
+| T1D Doctor     |        |      |
+| APS Technical Support     |        |      |
+
+## Monitoring
+* [My Nightscout site]()
 
 ## Tools
 version|name of component|command to re-install
