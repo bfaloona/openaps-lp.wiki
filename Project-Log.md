@@ -1,5 +1,13 @@
 ## OpenAPS Project Log
 
+### August 26
+* New loop implemented using [Scott Leibrand setup script](https://github.com/scottleibrand/openaps-sh/blob/json-import/setup.sh)
+  * Added NIGHTSCOUT_HOST & SECRET_API vars in crontab
+  * Updated mmeowlink link path in script
+  * Skipped mmeowlink/bin/mmeowlink-any-pump-comms.py test because it kept failing with `No comms found`
+* sudo npm install -g git://github.com/openaps/oref0.git'#dev'
+* Weaved experienced some sort of outage, where I could not login or even request a password reset. All's well now.
+
 ### August 23
 * Testing [loop setup script](https://github.com/scottleibrand/openaps-sh/blob/json-import/setup.sh)
 * Nightscout site returning 500 errors for UI requests. The entries API returns stale data.
