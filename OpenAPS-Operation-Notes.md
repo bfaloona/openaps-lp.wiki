@@ -19,9 +19,12 @@ Treat this document as a guide that helps you provide details for each of the to
 ## Monitoring
 * [My Nightscout site]()
 
-## Tools
+## Software
 |version|name of component|command to re-install|
 | :-- | :-- | :-- |
+|  | python setuptools | sudo apt-get install python-pip python-setuptools |
+|  | openaps stable | sudo pip install -U openaps |
+|  | openaps dev | sudo pip install -U git+git://github.com/openaps/openaps.git@dev |
 | 0.1.5 |oref0 stable|sudo npm install -g oref0|
 | - |oref0 development|sudo npm install -g git://github.com/openaps/oref0.git#dev|
 
@@ -38,18 +41,25 @@ Treat this document as a guide that helps you provide details for each of the to
 * OpenAPS uses time from CGM data, pump
 
 ## Monitoring
-* Is hardware running?
-* Is system running?
-* Does system have a network connection?
-* Is My OpenAPS loop starting?
-* Is My OpenAPS loop succeeding?
+* Is APS device powered on?
+* Is APS system running?
+* Is APS system on a network?
+* Is my APS loop starting?
+* Is my APS loop succeeding?
 * Does system need a reboot?
 
 ## Power
 * Turn off APS
 * Reboot APS
 * Charge APS
-*  Low Battery
+* Low APS Battery
+* Pump Battery specification
+* Pump Battery replacement frequency 
+
+## Radio communication
+* Safe range: 2 meters
+* Max range: 10 meters
+* Additional APS recievers
 
 ## Troubleshooting
 * Login with ssh
