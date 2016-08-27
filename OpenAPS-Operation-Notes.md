@@ -18,22 +18,23 @@ Treat this document as a guide that helps you provide details for each of the to
 
 ## Monitoring
 * [My Nightscout site]()
+* Papertrail [APS logs]()
 
 ## Software
 |version|name of component|command to re-install|
 | :-- | :-- | :-- |
-|  | python setuptools | sudo apt-get install python-pip python-setuptools |
-|  | openaps stable | sudo pip install -U openaps |
-|  | openaps dev | sudo pip install -U git+git://github.com/openaps/openaps.git@dev |
-| 0.1.5 |oref0 stable|sudo npm install -g oref0|
-| - |oref0 development|sudo npm install -g git://github.com/openaps/oref0.git#dev|
+|  | python setuptools | `sudo apt-get install python-pip python-setuptools` |
+|  | openaps stable | `sudo pip install -U openaps` |
+|  | openaps dev | `sudo pip install -U git+git://github.com/openaps/openaps.git@dev` |
+| 0.1.5 |oref0 stable| `sudo npm install -g oref0` |
+| - |oref0 development| `sudo npm install -g git://github.com/openaps/oref0.git#dev` |
 
 ## Network Access
 
 ## Remote Login
 * [Dynamic network solution]() (Weaved, etc)
-* [OpenAPS Docs]()
-* [OpenAPS Community Discussion]()
+* [OpenAPS Docs](http://openaps.readthedocs.io/en/latest/)
+* [OpenAPS Community Discussion](https://gitter.im/nightscout/intend-to-bolus)
 
 ## Setup and Maintenance
 
