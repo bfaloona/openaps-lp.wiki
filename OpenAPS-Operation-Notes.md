@@ -20,9 +20,10 @@ Treat this document as a guide that helps you provide details for each of the to
 * [My Nightscout site]()
 
 ## Tools
-version|name of component|command to re-install
-0.2.0|oref0 stable|sudo npm install -g oref0
--|oref0 development|sudo npm install -g git://github.com/openaps/oref0.git#dev
+|version|name of component|command to re-install|
+| :-- | :-- | :-- |
+| 0.1.5 |oref0 stable|sudo npm install -g oref0|
+| - |oref0 development|sudo npm install -g git://github.com/openaps/oref0.git#dev|
 
 ## Network Access
 
