@@ -1,26 +1,28 @@
 > **Standard Liability Disclaimer Here** Any information on this page is experimental and/or unsuitable for operating medical devices or documenting medical procedures. Any use of this document for any medical purposes is at your own risk.
 
-### Instructions
-
 This template is meant to kick start the process of documenting the day to day operation and maintenance of your APS hardware and software. 
 
-Create your own version of this document by copying the [markdown text]() and then creating a GitHub [wiki page]() or [gist]() that you will update and maintain.
+Create your own version of this document by copying the [markdown text](./OpenAPS-Operation-Notes.md) and then creating a GitHub [wiki page](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/) or [gist](https://help.github.com/articles/creating-gists/) that you will update and maintain.
 
-Treat this document as a guide that helps you provide details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and those operating the OpenAPS implementation.
+Treat this document as a guide that helps you identify and document details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and those operating the OpenAPS implementation.
+
+===
+===
 
 ## Overview
 
 | Role | Name | Phone |
 | :---         |     :---:      |          :--- |
 | T1D   |      |    |
-| Primary Support     |        |      |
 | Emergency Contact     |        |      |
 | T1D Doctor     |        |      |
-| APS Technical Support     |        |      |
+| APS Operator     |        |      |
+| APS Operator     |        |      |
+| APS Operator     |        |      |
 
 ## Monitoring
-* [My Nightscout site]()
-* Papertrail [APS logs]()
+* [My Nightscout site]() (your nightscout site)
+* [My APS logging online]() (papertrail or other online logging service)
 
 ## Software
 |version|name of component|command to re-install|
@@ -32,7 +34,8 @@ Treat this document as a guide that helps you provide details for each of the to
 | - |oref0 development| `sudo npm install -g git://github.com/openaps/oref0.git#dev` |
 
 ## Network Access
-
+* Dynamic DNS details (describe domain name, service, account, etc)
+* Dynamic SSH details (describe service, account, etc.) 
 ## Remote Login
 * [Dynamic network solution]() (Weaved, etc)
 * [OpenAPS Docs](http://openaps.readthedocs.io/en/latest/)
