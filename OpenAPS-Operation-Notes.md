@@ -26,10 +26,11 @@ Treat this document as a guide that helps you identify and document details for 
 
 ## Hardware
 |item|model|backup items|purchase link|specification / documentation|
+|---|---|---|---|---|
 | System | Raspberry Pi Zero | 1 |  |  |
 | Radio | TI Stick | 0 |  |  |
 | Battery | Zendure 10k | 0 |  |  |
-| WiFi | ? | 1 |  |
+| WiFi | ? | 1 |  | |
 
 ## Software
 |version|name of component|command to re-install|
