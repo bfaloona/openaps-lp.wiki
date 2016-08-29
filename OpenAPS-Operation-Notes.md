@@ -1,4 +1,4 @@
-> **Standard Liability Disclaimer Here** Any information on this page is experimental and/or unsuitable for operating medical devices or documenting medical procedures. Any use of this document for any medical purposes is at your own risk.
+> **Insert Standard Liability Disclaimer Here** Any information on this page is experimental and/or unsuitable for operating medical devices or documenting medical procedures. Any use of this document for any medical purposes is at your own risk.
 
 This template is meant to kick start the process of documenting the day to day operation and maintenance of your APS hardware and software. 
 
@@ -24,6 +24,13 @@ Treat this document as a guide that helps you identify and document details for 
 * [My Nightscout site]() (your nightscout site)
 * [My APS logging online]() (papertrail or other online logging service)
 
+## Hardware
+|item|model|backup items|purchase link|specification / documentation|
+| System | Raspberry Pi Zero | 1 |  |  |
+| Radio | TI Stick | 0 |  |  |
+| Battery | Zendure 10k | 0 |  |  |
+| WiFi | ? | 1 |  |
+
 ## Software
 |version|name of component|command to re-install|
 | :-- | :-- | :-- |
@@ -34,14 +41,13 @@ Treat this document as a guide that helps you identify and document details for 
 | - |oref0 development| `sudo npm install -g git://github.com/openaps/oref0.git#dev` |
 
 ## Network Access
-* Dynamic DNS details (describe domain name, service, account, etc)
-* Dynamic SSH details (describe service, account, etc.) 
-## Remote Login
-* [Dynamic network solution]() (Weaved, etc)
+* [Dynamic network solution]() (Weaved, Dynamic DNS, etc)
+
+## Documentation and Community Support
 * [OpenAPS Docs](http://openaps.readthedocs.io/en/latest/)
 * [OpenAPS Community Discussion](https://gitter.im/nightscout/intend-to-bolus)
 
-## Setup and Maintenance
+## Maintenance
 
 ### Time and Timezones
 * OpenAPS uses time from CGM data, pump
