@@ -1,8 +1,10 @@
+> **Standard Liability Disclaimer Here** Any information on this page is experimental and/or unsuitable for operating medical devices or documenting medical procedures. Any use of this document for any medical purposes is at your own risk.
+
 ### Instructions
 
-If you build a DIY OpenAPS implementation, you might find these notes useful for day to day operation and troubleshooting.
+This template is meant to kick start the process of documenting the day to day operation and maintenance of your APS hardware and software. 
 
-**You can copy and modify this document** to reflect the details of your OpenAPS implementation (both hardware and software). 
+Create your own version of this document by copying the [markdown text]() and then creating a GitHub [wiki page]() or [gist]() that you will update and maintain.
 
 Treat this document as a guide that helps you provide details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and those operating the OpenAPS implementation.
 
