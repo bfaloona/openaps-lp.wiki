@@ -1,10 +1,14 @@
-> **Insert Standard Liability Disclaimer Here** Any information on this page is experimental and/or unsuitable for operating medical devices or documenting medical procedures. Any use of this document for any medical purposes is at your own risk.
+> **Insert Standard Liability Disclaimer Here** 
 
-This template is meant to kick start the process of documenting the day to day operation and maintenance of your APS hardware and software. 
+> Any information on this page is experimental and/or unsuitable for operating medical devices or documenting medical procedures. Any use of this document for any medical purposes is at your own risk.
 
-Create your own version of this document by copying the [markdown text](./OpenAPS-Operation-Notes.md) and then creating a GitHub [wiki page](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/) or [gist](https://help.github.com/articles/creating-gists/) that you will update and maintain.
+This document can act as a guide to help you identify and document the details of day to day operation and maintenance for your APS hardware and software.  
 
-Treat this document as a guide that helps you identify and document details for each of the topics below. The information and instructions should be as detailed or generalized as suits the T1D and those operating the OpenAPS implementation.
+Create **your own private version** of this document by copying the [markdown text](./OpenAPS-Operation-Notes.md) and then creating a GitHub [wiki page](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/) or [gist](https://help.github.com/articles/creating-gists/) that you will update and maintain. The information and instructions should be as detailed or high-level as suits the T1D and those operating the OpenAPS implementation.
+
+> **Use all appropriate caution with how you record and share your information.** Please share what you learn, but never share access to your device or to data you consider private.
+
+
 
 ===
 ===
