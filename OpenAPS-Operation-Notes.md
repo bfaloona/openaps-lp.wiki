@@ -15,14 +15,14 @@ Create **your own private version** of this document by copying the [markdown te
 
 ## Overview
 
-| Role | Name | Phone |
+| Role | Name | Contact Info |
 | :---         |     :---:      |          :--- |
 | T1D   |      |    |
 | Emergency Contact     |        |      |
 | T1D Doctor     |        |      |
 | APS Operator     |        |      |
 | APS Operator     |        |      |
-| APS Operator     |        |      |
+| OpenAPS Community |   | [intend-to-bolus](https://gitter.im/nightscout/intend-to-bolus) gitter channel |
 
 ## Monitoring
 * [My Nightscout site]() (your nightscout site)
@@ -51,14 +51,11 @@ Create **your own private version** of this document by copying the [markdown te
 * From local network
   * Find local device with ssh port open: `sudo nmap -p22 -sV 192.168.0.0/24`
   * Connect to device hostname: `ssh pi@raspberrypi.local`
+
 ## Documentation and Community Support
 * [OpenAPS Docs](http://openaps.readthedocs.io/en/latest/)
 * [OpenAPS Community Discussion](https://gitter.im/nightscout/intend-to-bolus)
 
-## Maintenance
-
-### Time and Timezones
-* OpenAPS uses time from CGM data, pump
 
 ## Monitoring
 * Is APS device powered on?
@@ -89,6 +86,20 @@ Create **your own private version** of this document by copying the [markdown te
 * Unknown system failure
 
 ## Maintenance
+
+### Time and Timezones
+* Set clock on boot
+* Traveling to different timezones
+* System Overview: OpenAPS sees timestamps from 
+  * CGM device data
+  * Nightscout CGM data
+  * Pump
+  * Linux system time
+
+### Raspberry Pi Configuration
+* [Headless Pi config](https://davidmaitland.me/2015/12/raspberry-pi-zero-headless-setup/)
+
+### Software updates
 * Update Nightscout
 * Update OpenAPS
 * Update oref0
