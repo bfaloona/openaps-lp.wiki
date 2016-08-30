@@ -37,13 +37,16 @@ Treat this document as a guide that helps you identify and document details for 
 | :-- | :-- | :-- |
 |  | python setuptools | `sudo apt-get install python-pip python-setuptools` |
 |  | openaps stable | `sudo pip install -U openaps` |
-|  | openaps dev | `sudo pip install -U git+git://github.com/openaps/openaps.git@dev` |
 | 0.1.5 |oref0 stable| `sudo npm install -g oref0` |
+|  | openaps development | `sudo pip install -U git+git://github.com/openaps/openaps.git@dev` |
 | - |oref0 development| `sudo npm install -g git://github.com/openaps/oref0.git#dev` |
 
 ## Network Access
-* [Dynamic network solution]() (Weaved, Dynamic DNS, etc)
-
+* Dynamic network solution: [Weaved](https://developer.weaved.com/portal/members/home.php), Dynamic DNS, other
+* Fixed IP Address: 100.100.100.100 
+* From local network
+  * Find local device with ssh port open: `sudo nmap -p22 -sV 192.168.0.0/24`
+  * Connect to device hostname: `ssh pi@raspberrypi.local`
 ## Documentation and Community Support
 * [OpenAPS Docs](http://openaps.readthedocs.io/en/latest/)
 * [OpenAPS Community Discussion](https://gitter.im/nightscout/intend-to-bolus)
