@@ -1,5 +1,8 @@
 ## OpenAPS Project Log
 
+### August 31
+* Working to fix IOB and tempbasals
+
 ### August 26
 * New loop implemented using [Scott Leibrand setup script](https://github.com/scottleibrand/openaps-sh/blob/json-import/setup.sh)
   * Added NIGHTSCOUT_HOST & SECRET_API vars in crontab
