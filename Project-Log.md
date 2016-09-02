@@ -4,6 +4,7 @@
 * Put nightscout get glucose step into it's own loop
 * temp targets and temp basals from care portal nightscout plugin are working
 * openaps glucose forecast in nightscout is working
+* set max_daily_safety_multiplier to 4 (default is 3)
 
 ### August 31
 * Working to fix IOB and temp targets
