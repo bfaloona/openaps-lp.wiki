@@ -1,7 +1,12 @@
 ## OpenAPS Project Log
 
+### September 2
+* Put nightscout get glucose step into it's own loop
+* temp targets and temp basals from care portal nightscout plugin are working
+* openaps glucose forecast in nightscout is working
+
 ### August 31
-* Working to fix IOB and tempbasals
+* Working to fix IOB and temp targets
 
 ### August 26
 * New loop implemented using [Scott Leibrand setup script](https://github.com/scottleibrand/openaps-sh/blob/json-import/setup.sh)
