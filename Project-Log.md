@@ -2,7 +2,7 @@
 
 ### September 5
 * Day 1 of building edison + TI stick rig
-* Need to write a [PiZero-TI-Stick-OpenAPS-Summary[(Raspberry Pi Zero + TI Stick Rig Summary)
+* Need to write a [PiZero-TI-Stick-OpenAPS-Summary](Raspberry Pi Zero + TI Stick Rig Summary)
 
 ### September 2
 * Put nightscout get-ns-glucose step into its own loop
