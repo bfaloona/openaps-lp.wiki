@@ -1,7 +1,7 @@
 ## Objectives
 * Primary APS for T1D
 * 1.5+ day battery life
-* reuse openaps loop and config from [previous rig]()
+* reuse openaps loop and config from [previous rig](Raspberry-Pi-Zero---TI-Stick-Rig-Summary)
 
 ## User specs
 * USB charging cable or port
