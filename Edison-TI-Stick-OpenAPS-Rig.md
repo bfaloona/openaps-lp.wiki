@@ -1,7 +1,7 @@
 ## Objectives
 * Primary APS for T1D
 * 1.5+ day battery life
-* reuse openaps loop and config from [previous rig](Raspberry-Pi-Zero---TI-Stick-Rig-Summary)
+* reuse openaps loop and config from [previous rig](Raspberry-Pi-Zero-TI-Stick-Rig-Summary)
 
 ## User specs
 * USB charging cable or port
@@ -18,15 +18,13 @@
   * Base block
   * Battery block
   * GPIO block
-* TI Stick
-
+* TI Stick connected via USB
 
 ## Software
 * Ubilinux
 * cgm-remote-monitor (nightscout)
 * OpenAPS / Oref0
 * mmeowlink (TI Stick)
-* 
 
 ## Services
 * Weaved - ssh connections
@@ -36,3 +34,6 @@
 * heroku - deployment
 
 
+## Guides and Documentation links
+* https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison
+* https://github.com/oskarpearson/mmeowlink/wiki/Prepare-the-Edison-for-OpenAPS
