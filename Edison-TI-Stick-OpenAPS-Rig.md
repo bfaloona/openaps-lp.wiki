@@ -23,6 +23,17 @@
 
 
 ## Software
+* Ubilinux
+* cgm-remote-monitor (nightscout)
+* OpenAPS / Oref0
+* mmeowlink (TI Stick)
+* 
 
+## Services
+* Weaved - ssh connections
+* Papertrail - online logs
+* Github - source code
+* mLab - mongo database
+* heroku - deployment
 
 
