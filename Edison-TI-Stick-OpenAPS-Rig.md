@@ -20,6 +20,11 @@
   * GPIO block
 * TI Stick connected via USB
 
+## Documentation / Guides links
+* https://github.com/oskarpearson/mmeowlink/wiki/TI-USB-stick
+  * https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison
+  * https://github.com/oskarpearson/mmeowlink/wiki/Prepare-the-Edison-for-OpenAPS
+
 ## Software
 * Ubilinux
 * cgm-remote-monitor (nightscout)
@@ -32,8 +37,3 @@
 * Github - source code
 * mLab - mongo database
 * heroku - deployment
-
-
-## Guides and Documentation links
-* https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison
-* https://github.com/oskarpearson/mmeowlink/wiki/Prepare-the-Edison-for-OpenAPS
