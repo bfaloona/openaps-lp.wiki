@@ -1,8 +1,7 @@
 ## Objectives
 * Primary APS for T1D
-* 1+ day battery life
-* Under 16 ounces
-* Under 5x3x2 inches
+* 1.5+ day battery life
+* reuse openaps loop and config from [previous rig]()
 
 ## User specs
 * USB charging cable or port
