@@ -1,7 +1,7 @@
 ## Objectives
 * Primary APS for T1D
 * 1.5+ day battery life
-* reuse openaps loop and config from [previous rig](Raspberry-Pi-Zero-TI-Stick-Rig-Summary)
+* reuse openaps loop and any relevant config from [previous rig](Raspberry-Pi-Zero-TI-Stick-Rig-Summary)
 
 ## User specs
 * USB charging cable or port
@@ -13,12 +13,17 @@
   * Application Error
 
 ## Hardware
-* Edison 'Standard Power On Board Antenna'
-* Sparkfun
-  * Base block
-  * Battery block
-  * GPIO block
-* TI Stick connected via USB
+* Edison Compute Module 'Standard Power On Board Antenna'
+* Base block
+  * Cable: OTG USB to Micro USB
+    * TI Stick
+  * Cable: 5v power Micro USB
+    * 2,000mAh (?) power bank
+* Battery block
+  * Use included 400mAh battery as battery backup while swapping power banks
+  * Rewire with larger battery to remove need for external power bank
+* GPIO block
+  * Various LED indicator lights
 
 ## Documentation / Guides links
 * https://github.com/oskarpearson/mmeowlink/wiki/TI-USB-stick
