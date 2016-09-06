@@ -5,12 +5,14 @@
 
 ## User specs
 * USB charging cable or port
+* OS Shutdown button
 * WIFI connection required
-* Indicator lights
+* Indicators
   * Battery level
-  * System On
-  * Network connection
-  * Application Error
+  * System on
+  * Network connection ok
+  * Error occurred
+* Simple text display
 
 ## Hardware
 * Edison Compute Module 'Standard Power On Board Antenna'
