@@ -20,7 +20,7 @@
   * Cable: OTG USB to Micro USB
     * TI Stick
   * Cable: 5v power Micro USB
-    * 3,500mAh power bank with pass through charge
+    * 3,500mAh power bank with pass through charging
 * [Battery block](https://www.sparkfun.com/products/13037)
   * Use included 400mAh battery as battery backup while swapping power banks
   * Rewire with larger battery to remove need for external power bank
