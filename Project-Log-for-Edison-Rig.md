@@ -3,6 +3,32 @@
 * Connections available:
   * `sudo screen /dev/tty.usbserial-DN018S8D 115200` Using Mac OS X via console cable
   * `ssh edison@openaps-lp-edison.local` Using local internet connection
+* Setup continues:
+```
+dpkg -P nodejs nodejs-dev
+apt-get update && apt-get -y dist-upgrade && apt-get -y autoremove
+apt-get install -y sudo strace tcpdump screen acpid
+adduser edison sudo
+adduser edison dialout
+```
+* `reboot` and continue:
+```
+sudo -i
+sed -i 's/wheezy/jessie/g' /etc/apt/sources.list
+rm -f /etc/apt/sources.list.d/nodesource.list
+
+sudo apt-get update
+sudo apt-get -y install apt dpkg aptitude
+  - Yes to restart services if it asks you
+sudo apt-get -y upgrade
+  # ERROR I was prompted to run: sudo apt-get update --fix-missing
+  # then I reran: sudo apt-get -y upgrade
+  # SUCCESS
+sudo apt-get -y autoremove
+sudo apt-get clean   # equivalent to 'rm -f /var/cache/apt/archives/*.deb'
+sudo dpkg-reconfigure tzdata
+sudo reboot
+```
 
 ## September 6
 * Attempting to connect Mac OS X to edison console
