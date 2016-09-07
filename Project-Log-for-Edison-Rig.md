@@ -1,5 +1,8 @@
 ## September 7
 * Updated `/etc/network/interfaces`, `/etc/hostname`, and `/etc/hosts`
+* Connections available:
+  * `sudo screen /dev/tty.usbserial-DN018S8D 115200`
+  * `ssh edison@openaps-lp-edison.local`
 
 ## September 6
 * Attempting to connect Mac OS X to edison console
