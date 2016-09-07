@@ -29,7 +29,20 @@ sudo apt-get clean   # equivalent to 'rm -f /var/cache/apt/archives/*.deb'
 sudo dpkg-reconfigure tzdata
 sudo reboot
 ```
-
+* Install openaps, etc
+```
+sudo apt-get install python-pip python-setuptools
+sudo apt-get install npm
+sudo npm install -g git://github.com/openaps/oref0.git#dev
+git clone https://github.com/bfaloona/openaps-lp3.git
+```
+  * https://github.com/oskarpearson/mmeowlink/wiki/Installing-MMeowlink
+```
+cd ~/src
+git clone https://github.com/oskarpearson/mmeowlink.git
+cd mmeowlink && git checkout master
+sudo pip install -e .
+```
 ## September 6
 * Attempting to connect Mac OS X to edison console
   * `sudo screen /dev/tty.usbserial-DN018S8D` returns a blank console without a prompt. Pressing enter a few times, as suggested, does not display login prompt. 
