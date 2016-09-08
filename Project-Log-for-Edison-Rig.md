@@ -1,3 +1,7 @@
+## September 8
+* Weaved won't work on the edison. :cry:
+* Plugging the battery board to the base board, ACTUAL SPARKS 🔌 😨 🔥 SPARKS flew into the air. Apparently the electrical tape protecting the known short risk (described on the sparkfun base block product page) was not sufficient. 
+
 ## September 7
 * Updated `/etc/network/interfaces`, `/etc/hostname`, and `/etc/hosts`
 * Connections available:
