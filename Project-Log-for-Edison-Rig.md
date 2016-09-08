@@ -51,3 +51,27 @@ sudo pip install -e .
 * From PiZero, attempting to run `toFlash/flashall.sh`
   * https://software.intel.com/en-us/flashing-firmware-on-your-intel-edison-board-mac-os-x
   * Success!
+```
+pi@openaps-lp:~/toFlash $ sudo ./flashall.sh
+Using U-Boot target: edison-blankcdc
+Now waiting for dfu device 8087:0a99
+Please plug and reboot the board
+Flashing IFWI
+Download	[=========================] 100%      4194304 bytes
+Download	[=========================] 100%      4194304 bytes
+Flashing U-Boot
+Download	[=========================] 100%       245760 bytes
+Flashing U-Boot Environment
+Download	[=========================] 100%        65536 bytes
+Flashing U-Boot Environment Backup
+Download	[=========================] 100%        65536 bytes
+Rebooting to apply partition changes
+Now waiting for dfu device 8087:0a99
+Flashing boot partition (kernel)
+Download	[=========================] 100%      5980160 bytes
+Flashing rootfs, (it can take up to 10 minutes... Please be patient)
+Download	[=========================] 100%   1610612736 bytes
+Rebooting
+U-boot & Kernel System Flash Success...
+Your board needs to reboot to complete the flashing procedure, please do not unplug it for 2 minutes.
+```
