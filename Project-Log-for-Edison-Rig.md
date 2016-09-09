@@ -1,3 +1,18 @@
+## September 9
+```
+edison@openaps-lp-edison:~$ df -h
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        1.4G  1.1G  287M  79% /
+devtmpfs         480M     0  480M   0% /dev
+tmpfs             97M  320K   96M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+tmpfs            193M     0  193M   0% /run/shm
+tmpfs            481M     0  481M   0% /tmp
+/dev/mmcblk0p7    32M  5.3M   27M  17% /boot
+/dev/mmcblk0p10  1.3G   23M  1.3G   2% /home
+```
+* Backup - https://github.com/oskarpearson/mmeowlink/wiki/Backing-up-and-cloning-your-OpenAPS-Edison
+
 ## September 8
 * Weaved won't work on the edison. :cry:
 * Plugging the battery board to the base board, ACTUAL 🔌 😨 🔥 SPARKS flew into the air. I gather the electrical tape protecting the known short risk (described on the sparkfun base block product page) was not sufficient. Edison now working fine.
