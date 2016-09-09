@@ -22,6 +22,18 @@ exclude_patterns:
   * RESULTS: 
     * 👍 syslog messages are being sent to papertrail site, but
     * 👎 `/var/log/openaps/loop.log` are not being sent
+* Configure WIFI networks
+  * http://www.algissalys.com/how-to/how-to-raspberry-pi-multiple-wifi-setup-through-the-command-line
+* Reinstall (was missing openaps-contrib)
+```
+sudo pip install -U openaps openaps-contrib
+sudo npm install -g git://github.com/openaps/oref0.git'#dev'
+sudo pip install -U git+git://github.com/oskarpearson/mmeowlink.git 
+sudo apt-get install nodejs-legacy npm
+```
+### Success!
+* Loop started working as soon as I enabled cron jobs!! :joy:
+
 
 ## September 7
 * Updated `/etc/network/interfaces`, `/etc/hostname`, and `/etc/hosts`
