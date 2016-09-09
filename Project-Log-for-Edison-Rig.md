@@ -1,6 +1,27 @@
 ## September 8
 * Weaved won't work on the edison. :cry:
-* Plugging the battery board to the base board, ACTUAL SPARKS 🔌 😨 🔥 SPARKS flew into the air. Apparently the electrical tape protecting the known short risk (described on the sparkfun base block product page) was not sufficient. 
+* Plugging the battery board to the base board, ACTUAL 🔌 😨 🔥 SPARKS flew into the air. I gather the electrical tape protecting the known short risk (described on the sparkfun base block product page) was not sufficient. Edison now working fine.
+* Install papertrail log file monitoring
+  * Don't watch syslog, just /var/log/openaps/loop.log
+  * download and `dpkg` install https://github.com/papertrail/remote_syslog2/releases/download/v0.18/remote-syslog2_0.18_i386.deb
+  * configure `log_files.yml` per https://github.com/papertrail/remote_syslog2/blob/master/examples/log_files.yml.example
+```
+edison@openaps-lp-edison:~$ sudo mkdir /var/log/openaps
+edison@openaps-lp-edison:~$ sudo nano /etc/log_files.yml 
+edison@openaps-lp-edison:~$ cat /etc/log_files.yml 
+files:
+  - /var/log/openaps/loop.log
+destination:
+  host: logs4.papertrailapp.com:39632
+  port: 39632
+  protocol: tls
+exclude_patterns:
+  - don't log on me
+```
+  * add line: `*.*          @logs4.papertrailapp.com:39632` to `/etc/rsyslog.conf`
+  * RESULTS: 
+    * 👍 syslog messages are being sent to papertrail site, but
+    * 👎 `/var/log/openaps/loop.log` are not being sent
 
 ## September 7
 * Updated `/etc/network/interfaces`, `/etc/hostname`, and `/etc/hosts`
