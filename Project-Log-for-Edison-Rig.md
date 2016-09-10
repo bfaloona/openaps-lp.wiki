@@ -1,5 +1,5 @@
 ## September 10
-* device does not get a dhcp lease at boot, but I can still ssh into it. 
+* device network at boot, but I can still ssh into it. 
 ```
 # temporary solution:
 sudo dhclient -r wlan0
@@ -8,6 +8,8 @@ sudo dhclient wlan0
 iface default inet dhcp
 ```
 * Flash backup TI Stick
+  * https://github.com/oskarpearson/mmeowlink/wiki/TI-USB-stick
+  * Got stuck because I had not powered the TI Stick via USB. Once I did that the CC Debugger went green and could see the TI Stick. However, the erase step failed. SUCCESS when I switched TI Stick to new USB port power source.
 
 ## September 9
 ```
