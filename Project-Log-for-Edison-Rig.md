@@ -1,3 +1,7 @@
+## Septermber 10
+* Flash backup TI Stick
+* Solder TI Stick to edison!
+
 ## September 9
 ```
 edison@openaps-lp-edison:~$ df -h
@@ -12,9 +16,11 @@ tmpfs            481M     0  481M   0% /tmp
 /dev/mmcblk0p10  1.3G   23M  1.3G   2% /home
 ```
 * Backup - https://github.com/oskarpearson/mmeowlink/wiki/Backing-up-and-cloning-your-OpenAPS-Edison
-* Install watchdog
+  * SUCCESS! `dd bs=4M if=/dev/mmcblk0 | gzip > /media/usbdrive/IMAGE_NAME.gz`
+  * Need to test Flash / Restore
+* Installed watchdog
 * Install OLED block and drivers
-
+  * Ug, looks tedious
 ## September 8
 * Weaved won't work on the edison. :cry:
 * Plugging the battery board to the base board, ACTUAL 🔌 😨 🔥 SPARKS flew into the air. I gather the electrical tape protecting the known short risk (described on the sparkfun base block product page) was not sufficient. Edison now working fine.
