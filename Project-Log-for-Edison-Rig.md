@@ -1,4 +1,16 @@
 ## September 10
+* device does not get a dhcp lease at boot, but I can still ssh into it. 
+  * manually running this solves it:
+```
+sudo dhclient -r wlan0
+sudo dhclient wlan0
+```
+
+  * updated `/etc/network/interfaces` per http://raspberrypi.stackexchange.com/questions/11882/wpa-roam-can-only-be-used-with-the-manual-inet-method and now I can't ssh to it. ??
+* Unable to connect via USB-to-serial from mac. ??!!??
+
+
+## Next up
 * Flash backup TI Stick
 * Solder TI Stick to edison!
 
