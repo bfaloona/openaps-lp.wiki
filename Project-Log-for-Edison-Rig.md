@@ -1,4 +1,4 @@
-## Septermber 10
+## September 10
 * Flash backup TI Stick
 * Solder TI Stick to edison!
 
@@ -21,6 +21,7 @@ tmpfs            481M     0  481M   0% /tmp
 * Installed watchdog
 * Install OLED block and drivers
   * Ug, looks tedious
+
 ## September 8
 * Weaved won't work on the edison. :cry:
 * Plugging the battery board to the base board, ACTUAL 🔌 😨 🔥 SPARKS flew into the air. I gather the electrical tape protecting the known short risk (described on the sparkfun base block product page) was not sufficient. Edison now working fine.
