@@ -12,6 +12,8 @@ tmpfs            481M     0  481M   0% /tmp
 /dev/mmcblk0p10  1.3G   23M  1.3G   2% /home
 ```
 * Backup - https://github.com/oskarpearson/mmeowlink/wiki/Backing-up-and-cloning-your-OpenAPS-Edison
+* Install watchdog
+* Install OLED block and drivers
 
 ## September 8
 * Weaved won't work on the edison. :cry:
