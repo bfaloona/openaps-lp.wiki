@@ -1,10 +1,10 @@
 ## September 10
-* device network at boot, but I can still ssh into it. 
+* Device could not ping dns or ip addresses at boot! Strangely, I could still ssh into it. 
 ```
 # temporary solution:
 sudo dhclient -r wlan0
 sudo dhclient wlan0
-# actual solution, add to bottom of /etc/network/interfaces
+# root cause: this was missing from /etc/network/interfaces
 iface default inet dhcp
 ```
 * Flash backup TI Stick
