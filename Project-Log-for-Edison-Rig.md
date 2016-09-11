@@ -1,5 +1,9 @@
+## September 11
+* 
+
 ## September 10
-* Device could not ping dns or ip addresses at boot! Strangely, I could still ssh into it. 
+* DHCP missing from /etc/network/interfaces.
+  * Device accpeted ssh connections but could not ping dns or ip addresses at boot!
 ```
 # temporary solution:
 sudo dhclient -r wlan0
@@ -7,9 +11,15 @@ sudo dhclient wlan0
 # root cause: this was missing from /etc/network/interfaces
 iface default inet dhcp
 ```
+
 * Flash backup TI Stick
   * https://github.com/oskarpearson/mmeowlink/wiki/TI-USB-stick
   * Got stuck because I had not powered the TI Stick via USB. Once I did that the CC Debugger went green and could see the TI Stick. However, the erase step failed. SUCCESS when I switched TI Stick to new USB port power source.
+
+* Expanded battery
+  * Wired a [Tenergy Li-Ion 2600mAh Flat Top](https://www.amazon.com/Tenergy-Cylindrical-2600mAh-Rechargeable-Battery/product-reviews/B001JDRPXM/ref=pd_lpo_23_lp_cr_1?ie=UTF8&refRID=RY0ZWZYYM56TH6ZH7S48) to the Sparkfun Battery Block
+
+* SSH Tunneling
 
 ## September 9
 ```
