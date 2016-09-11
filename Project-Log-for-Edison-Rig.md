@@ -4,6 +4,8 @@
   * SSH Tunneling
     * On edison: https://yaler.net/intel-edison
     * On client: https://yaler.net/ssh
+  * BLOCKED 😦 
+
 * Battery level
   * Compiled voltage binary to `bin/voltage` (https://github.com/cjo20/EdisonVoltage)
   * Add a `sudo crontab -e` of `*/3 * * * * /home/edison/openaps-lp3/bin/voltage json batteryVoltage battery > /home/edison/openaps-lp3/monitor/uploader.json`
@@ -13,6 +15,11 @@ edison@openaps-lp-edison:~/openaps-lp3$ openaps alias show format-ns-status
 format-ns-status ! bash -c "ns-status monitor/clock-zoned.json monitor/iob.json enact/suggested.json enact/enacted.json monitor/battery.json monitor/reservoir.json monitor/status.json --uploader monitor/uploader.json > upload/ns-status.json"
 ```
 
+*  Pebble
+```
+edison@openaps-lp-edison:~/openaps-lp3$ oref0 pebble monitor/glucose.json monitor/iob.json settings/basal_profile.json monitor/temp_basal.json enact/suggested.json enact/enacted.json monitor/meal.json 
+{"content":"137+14 16:07\n0.3U->190-190\nTmp: 29m@2.0 at 16:08\nReq: 30m@2.5U\nCOB: 0, Dev: 79, BGI: -4, ISF: 80, Target: 120; Eventual BG 190 >= 120, temp 2.025<2.5U/hr\nSched: 0.75U/hr\nmealCOB: 0g\nopenaps-lp-edison\n","refresh_frequency":1}
+```
 ## September 10
 * DHCP missing from /etc/network/interfaces.
   * Device accepted ssh connections but could not ping dns or ip addresses at boot!
