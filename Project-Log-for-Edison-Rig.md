@@ -4,7 +4,14 @@
   * SSH Tunneling
     * On edison: https://yaler.net/intel-edison
     * On client: https://yaler.net/ssh
-
+* Battery level
+  * Compiled voltage binary to `bin/voltage` (https://github.com/cjo20/EdisonVoltage)
+  * Add a `sudo crontab -e` of `*/3 * * * * /home/edison/openaps-lp3/bin/voltage json batteryVoltage battery > /home/edison/openaps-lp3/monitor/uploader.json`
+  * Add `--uploader uploader.json` to `ns-status` command.
+```
+edison@openaps-lp-edison:~/openaps-lp3$ openaps alias show format-ns-status
+format-ns-status ! bash -c "ns-status monitor/clock-zoned.json monitor/iob.json enact/suggested.json enact/enacted.json monitor/battery.json monitor/reservoir.json monitor/status.json --uploader monitor/uploader.json > upload/ns-status.json"
+```
 
 ## September 10
 * DHCP missing from /etc/network/interfaces.
