@@ -1,9 +1,14 @@
 ## September 11
-* 
+* Remote access
+  * Weaved beta installer fails because `systemd` init software is not installed. https://developer.weaved.com/portal/members/edison.php
+  * SSH Tunneling
+    * On edison: https://yaler.net/intel-edison
+    * On client: https://yaler.net/ssh
+
 
 ## September 10
 * DHCP missing from /etc/network/interfaces.
-  * Device accpeted ssh connections but could not ping dns or ip addresses at boot!
+  * Device accepted ssh connections but could not ping dns or ip addresses at boot!
 ```
 # temporary solution:
 sudo dhclient -r wlan0
