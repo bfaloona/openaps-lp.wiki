@@ -1,3 +1,12 @@
+## September 20
+* Reboot daily at 6pm: `0 18 * * * /sbin/shutdown -r +5`
+* Several issues occurring that render the edison useless
+  * `openaps pump-loop` now waits a minute after an error. It was erroring out 3 times a minute.
+  * network constantly dropping `avahi-daemon:  Withdrawing address record for ...`
+  * TI Stick device disappears!
+    * workaround is to reboot 😦 
+    * pump-loop fails (slilently 😠) with: `serial.serialutil.SerialException: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'`
+
 ## September 11
 * Remote access
   * Weaved beta installer fails because `systemd` init software is not installed. https://developer.weaved.com/portal/members/edison.php
