@@ -1,3 +1,17 @@
+## October 15 - Edison Rebuild
+> Edison was bricked (?) in Sept by some unknown event
+
+* Install instructions: https://github.com/oskarpearson/mmeowlink/wiki/Prepare-the-Edison-for-OpenAPS
+  * https://software.intel.com/en-us/node/637974#manual-flash-process
+  * Solution:
+    * Edison console
+    * Edison OTG to Pi3 USB
+    * Pi3 console GPIO to USB
+* jubilinux installed!
+```
+[FAILED] Failed to start Hostname Service.
+See 'systemctl status systemd-hostnamed.service' for details.```
+
 ## September 20
 * Reboot daily at 6pm: `0 18 * * * /sbin/shutdown -r +5`
 * Several issues occurring that render the edison useless
