@@ -7,9 +7,17 @@ This document is for private use.
 
 This wiki page contains information about LP APS hardware, software, processes, and development. PLEASE UPDATE regularly. :smile:
 
+## Rigs
+
+
+| Hostname | Name | Hardware | Wiki Page |
+| --- | --- | --- | --- |
+|openaps-lp|Pi Zero|TI Stick, Zendure 10Ah| [OpenAPS LP Pi Zero Operation Guide](OpenAPS LP Pi Zero Operation Guide) |
+|openaps-lp-edison|Edison Black|Sparkfun Base + Battery, TI Stick, 4.4Ah batttery| [OpenAPS LP Edison Operation Guide](OpenAPS LP Edison Operation Guide) |
+
+
 ### Key Wiki Pages
 * [Project-Log-for-Edison-Rig](Project-Log-for-Edison-Rig)
-* [OpenAPS LP Pi Zero Operation Guide](OpenAPS LP Pi Zero Operation Guide)
 
 ## Monitoring
 * [My Nightscout site](https://nightscout-lp.herokuapp.com/) (hosted at Heroku)
