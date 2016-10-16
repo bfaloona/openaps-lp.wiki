@@ -10,7 +10,8 @@
 * jubilinux installed!
 ```
 [FAILED] Failed to start Hostname Service.
-See 'systemctl status systemd-hostnamed.service' for details.```
+See 'systemctl status systemd-hostnamed.service' for details.
+```
 
 ## September 20
 * Reboot daily at 6pm: `0 18 * * * /sbin/shutdown -r +5`
