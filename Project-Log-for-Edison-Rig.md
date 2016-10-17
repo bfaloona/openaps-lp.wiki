@@ -1,5 +1,62 @@
 ## October 16
+* Continuing install instructions: https://github.com/oskarpearson/mmeowlink/wiki/Prepare-the-Edison-for-OpenAPS
 * Setup baseline config
+  * Fixed `/etc/network/interfaces` , caused by serial/screen issues corrupting files in nano.
+  * Finished [setup](https://github.com/oskarpearson/mmeowlink/wiki/Prepare-the-Edison-for-OpenAPS#install-packages-ssh-keys-and-other-settings)
+* Install OpenAPS
+  * http://openaps.readthedocs.io/en/latest/docs/walkthrough/phase-2/oref0-setup.html
+```
+oref0@0.2.0 /usr/local/lib/node_modules/oref0
+├── timezone@0.0.47
+├── yargs@4.3.2 (decamelize@1.2.0, camelcase@2.1.1, y18n@3.2.1, window-size@0.2.0, require-main-filename@1.0.1, lodash.assign@4.2.0, yargs-parser@2.4.1, cliui@3.2.0, string-width@1.0.2, os-locale@1.4.0, pkg-conf@1.1.3, read-pkg-up@1.0.1)
+└── share2nightscout-bridge@0.1.5 (request@2.53.0)
+openaps installed
+openaps 0.1.5
+```
+
+* Run oref0-setup.sh
+```
+What would you like to call your loop directory? [myopenaps] openaps-lp-ed
+Ok, openaps-lp-ed it is.
+What is your pump serial number? 123456
+Ok, 123456 it is.
+What kind of CGM are you using? (i.e. G4, shareble, G5, MDT) shareable
+Ok, shareable it is.
+Are you using mmeowlink? If not, press enter. If so, what TTY port (i.e. /dev/ttySOMETHING)? /dev/ttyACM0
+Ok, TTY /dev/ttyACM0 it is.
+Are you using Nightscout? If not, press enter.
+If so, what is your Nightscout host? (i.e. https://mynightscout.azurewebsites.net)? https://nightscout-lp.herokuapp.com/
+Ok, https://nightscout-lp.herokuapp.com/ it is.
+And what is your Nightscout api secret (i.e. myplaintextsecret)? ABC123
+Ok, ABC123 it is.
+Do you need any advanced features? y/[N] y
+Enable automatic sensitivity adjustment? y/[N] y
+Enable advanced meal assist? y/[N] y
+Setting up oref0 in /home/edison/openaps-lp-ed for pump 762459 with shareable CGM, 
+NS host https://nightscout-lp.herokuapp.com/, TTY /dev/ttyACM0, advanced features  autosens  meal 
+Continue? y/[N] y
+Checking /home/edison/openaps-lp-ed: Initialized empty Git repository in /home/edison/openaps-lp-ed/.git/
+[master (root-commit) b198bb0] initializing openaps 0.1.5
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 openaps.ini
+/home/edison/openaps-lp-ed initialized
+/home/edison/src/oref0/ already exists; pulling latest
+Already up-to-date.
+Checking oref0 installation
+Installing latest oref0 dev
+
+> oref0@0.2.0 global-install /home/edison/src/oref0
+> npm install && sudo npm install -g && sudo npm link && sudo npm link oref0
+
+```
+
+* Backup Edison
+```
+mkdir -p /media/usbdrive
+mount /dev/sda1 /media/usbdrive
+dd bs=4M if=/dev/mmcblk0 | gzip > /media/usbdrive/2016Oct16-openaps-lp-edison.gz
+```
+
 * Review startup messages
 ```
 [FAILED] Failed to start Hostname Service.
