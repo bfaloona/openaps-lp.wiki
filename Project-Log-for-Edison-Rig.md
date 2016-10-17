@@ -63,6 +63,11 @@ dd bs=4M if=/dev/mmcblk0 | gzip > /media/usbdrive/2016Oct16-openaps-lp-edison.gz
 See 'systemctl status systemd-hostnamed.service' for details.
 ```
 * Flash 3 edisons
+* Improve screen on Mac with this addition to `~/.screenrc`
+```
+# Enable mouse scrolling and scroll bar history scrolling
+termcapinfo xterm* ti@:te@
+```
 
 ## October 15 - Edison Rebuild
 > Edison was bricked (?) in Sept by some unknown event
